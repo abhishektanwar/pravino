@@ -1,5 +1,6 @@
 import Benefits from "./components/Benefits";
 import BottleGallery from "./components/BottleGallery";
+import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import HowItWorks from "./components/HowItWorks";
 import InterestForm from "./components/InterestForm";
@@ -16,6 +17,7 @@ export default function Home() {
       <ProductShowcase />
       <HowItWorks />
       <InterestForm />
+      <Footer />
     </>
   )
 }
